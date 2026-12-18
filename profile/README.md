@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <em>« Chacun a droit au respect de sa vie privée. »</em><br>
-  <sub><a href="https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006419288/">Article 9 du Code civil français</a></sub>
+  <em>“Everyone has the right to respect for their private life.”</em><br>
+  <sub><a href="https://fr.wikipedia.org/wiki/Vie_priv%C3%A9e#France">Article 9 of the French Civil Code</a></sub>
 </p>
 
 <p align="center">
